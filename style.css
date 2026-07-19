@@ -1,1 +1,12 @@
 style.css
+document.addEventListener("DOMContentLoaded", () => {
+  const button = document.querySelector("#surpriseBtn");
+  const message = document.querySelector("#message");
+
+  if (button) {
+    button.addEventListener("click", () => {
+      message.innerHTML = "✨ Tum meri life ka ek bahut special part ho ❤️✨";
+      button.style.display = "none";
+    });
+  }
+});
