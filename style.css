@@ -1,12 +1,22 @@
-style.css
-document.addEventListener("DOMContentLoaded", () => {
-  const button = document.querySelector("#surpriseBtn");
-  const message = document.querySelector("#message");
+sdocument.addEventListener("DOMContentLoaded", () => {
 
-  if (button) {
-    button.addEventListener("click", () => {
-      message.innerHTML = "✨ Tum meri life ka ek bahut special part ho ❤️✨";
-      button.style.display = "none";
+  const giftBtn = document.getElementById("giftBtn");
+  const surprise = document.getElementById("surprise");
+
+  giftBtn.addEventListener("click", () => {
+
+    surprise.classList.remove("hidden");
+
+    confetti({
+      particleCount: 200,
+      spread: 80,
+      origin: {
+        y: 0.6
+      }
     });
-  }
+
+    giftBtn.style.display = "none";
+
+  });
+
 });
